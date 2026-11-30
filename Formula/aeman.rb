@@ -5,21 +5,21 @@
 class Aeman < Formula
   desc "Short-term planning for engineering teams with web UI and MCP server"
   homepage "https://github.com/aenix-io/aeman"
-  version "0.55.8"
+  version "0.55.9"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aenix-io/aeman/releases/download/v0.55.8/aeman_0.55.8_darwin_amd64.tar.gz"
-      sha256 "cd1c111bb9baf9bf2a3a8a9920ac8ac3fa3d3051d8d0de21f4f74d1f9715e132"
+      url "https://github.com/aenix-io/aeman/releases/download/v0.55.9/aeman_0.55.9_darwin_amd64.tar.gz"
+      sha256 "fb115717e729291c51bba69fff33ea41a728f344a6b3d3ed22fb263ffdc2d47c"
 
       define_method(:install) do
         bin.install "aeman"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aenix-io/aeman/releases/download/v0.55.8/aeman_0.55.8_darwin_arm64.tar.gz"
-      sha256 "0985b4ffa18f381de0a1e7f3792a4347fbde8c21a43c75367d6490e795a0fcf1"
+      url "https://github.com/aenix-io/aeman/releases/download/v0.55.9/aeman_0.55.9_darwin_arm64.tar.gz"
+      sha256 "56f3166dde93bf9a07919bfc30f8586f9cf492129854bda9b3ca3241ddc199a0"
 
       define_method(:install) do
         bin.install "aeman"
@@ -29,15 +29,15 @@ class Aeman < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aenix-io/aeman/releases/download/v0.55.8/aeman_0.55.8_linux_amd64.tar.gz"
-      sha256 "6b795e3c3fbb4d08a5014f20385f24aa8f5d15bb6e6c57579b0c0fe11809150a"
+      url "https://github.com/aenix-io/aeman/releases/download/v0.55.9/aeman_0.55.9_linux_amd64.tar.gz"
+      sha256 "c417657073a8285f412270d3c82cecd3ba29de924da958061399be076e116661"
       define_method(:install) do
         bin.install "aeman"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aenix-io/aeman/releases/download/v0.55.8/aeman_0.55.8_linux_arm64.tar.gz"
-      sha256 "e4b4f79741a5ba9766d4ec5fcf756f328d53f09543a8d0ccfb8dfc0982a954ce"
+      url "https://github.com/aenix-io/aeman/releases/download/v0.55.9/aeman_0.55.9_linux_arm64.tar.gz"
+      sha256 "95bf27cf9fab29e8caf698dc1017f42b21a789ca69e6a57eb0ff167d29393fef"
       define_method(:install) do
         bin.install "aeman"
       end
